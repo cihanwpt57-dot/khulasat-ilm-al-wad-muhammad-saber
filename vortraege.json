@@ -1,0 +1,164 @@
+[
+ {
+  "playlist_nr": 1,
+  "titel": "المقدمة｜حلقة1｜خلاصة علم الوضع｜ الشيخ محمد صابر",
+  "video_id": "C05oMc2SlHQ",
+  "dauer_s": 1681,
+  "datei": "vortraege/001-1.md",
+  "rohdaten": "rohdaten/001-1.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 2,
+  "titel": "واضع اللغة｜حلقة2｜خلاصة علم الوضع｜ الشيخ محمد صابر",
+  "video_id": "bguvDtYQVTw",
+  "dauer_s": 988,
+  "datei": "vortraege/002-2.md",
+  "rohdaten": "rohdaten/002-2.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 3,
+  "titel": "الوضع النوعي والشخصي - مفهوم الكلي والجزئي - المشتقات｜حلقة3｜خلاصة علم الوضع｜ الشيخ محمد صابر",
+  "video_id": "2wJsD0nZTEY",
+  "dauer_s": 1831,
+  "datei": "vortraege/003-3.md",
+  "rohdaten": "rohdaten/003-3.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 4,
+  "titel": "ما يدخل في الوضع النوعي｜حلقة4｜خلاصة علم الوضع｜ الشيخ محمد صابر",
+  "video_id": "liCksQ9W9QY",
+  "dauer_s": 1558,
+  "datei": "vortraege/004-4.md",
+  "rohdaten": "rohdaten/004-4.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 5,
+  "titel": "الوضع التحقيقي والوضع التأويلي｜حلقة5｜خلاصة علم الوضع｜ الشيخ محمد صابر",
+  "video_id": "jT4RqWP9CZk",
+  "dauer_s": 1458,
+  "datei": "vortraege/005-5.md",
+  "rohdaten": "rohdaten/005-5.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 6,
+  "titel": "أنواع الوضع باعتبار الموضوع له1｜حلقة6｜خلاصة علم الوضع｜ الشيخ محمد صابر",
+  "video_id": "WBhRw_d0LH4",
+  "dauer_s": 1600,
+  "datei": "vortraege/006-1-6.md",
+  "rohdaten": "rohdaten/006-1-6.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 7,
+  "titel": "أنواع الوضع باعتبار الموضوع له2｜حلقة7｜خلاصة علم الوضع｜ الشيخ محمد صابر",
+  "video_id": "r4gG8j4NxCE",
+  "dauer_s": 1082,
+  "datei": "vortraege/007-2-7.md",
+  "rohdaten": "rohdaten/007-2-7.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 8,
+  "titel": "أنواع الوضع باعتبار الموضوع له3｜حلقة8｜خلاصة علم الوضع｜ الشيخ محمد صابر",
+  "video_id": "JgYFktzzcO0",
+  "dauer_s": 1903,
+  "datei": "vortraege/008-3-8.md",
+  "rohdaten": "rohdaten/008-3-8.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 9,
+  "titel": "تقسيم اللفظ باعتبار مدلوله ｜حلقة9｜خلاصة علم الوضع｜ الشيخ محمد صابر",
+  "video_id": "6xnjlUhNLVg",
+  "dauer_s": 1858,
+  "datei": "vortraege/009-9.md",
+  "rohdaten": "rohdaten/009-9.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 10,
+  "titel": "الكلام على المشتق - الفرق بين المادة والهيئة｜حلقة10｜خلاصة علم الوضع｜ الشيخ محمد صابر",
+  "video_id": "g7mSVdQYhpo",
+  "dauer_s": 1482,
+  "datei": "vortraege/010-10.md",
+  "rohdaten": "rohdaten/010-10.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 11,
+  "titel": "الكلام على الفعل｜حلقة11｜خلاصة علم الوضع｜ الشيخ محمد صابر",
+  "video_id": "bVuZju6MDHY",
+  "dauer_s": 1253,
+  "datei": "vortraege/011-11.md",
+  "rohdaten": "rohdaten/011-11.json",
+  "sammeldatei": "lesen/011-018.md"
+ },
+ {
+  "playlist_nr": 12,
+  "titel": "ما يدل على الجزئي｜حلقة12｜خلاصة علم الوضع｜ الشيخ محمد صابر",
+  "video_id": "_bH0K2fA7jg",
+  "dauer_s": 1193,
+  "datei": "vortraege/012-12.md",
+  "rohdaten": "rohdaten/012-12.json",
+  "sammeldatei": "lesen/011-018.md"
+ },
+ {
+  "playlist_nr": 13,
+  "titel": "الكلام على المعارف｜حلقة13｜خلاصة علم الوضع｜ الشيخ محمد صابر",
+  "video_id": "i8SuHC72OTM",
+  "dauer_s": 1232,
+  "datei": "vortraege/013-13.md",
+  "rohdaten": "rohdaten/013-13.json",
+  "sammeldatei": "lesen/011-018.md"
+ },
+ {
+  "playlist_nr": 14,
+  "titel": "الكلام على النكرة، والمثنى｜حلقة14｜خلاصة علم الوضع｜ الشيخ محمد صابر",
+  "video_id": "HCxKAiIf31A",
+  "dauer_s": 856,
+  "datei": "vortraege/014-14.md",
+  "rohdaten": "rohdaten/014-14.json",
+  "sammeldatei": "lesen/011-018.md"
+ },
+ {
+  "playlist_nr": 15,
+  "titel": "الكلام على الحروف｜حلقة15｜خلاصة علم الوضع｜ الشيخ محمد صابر",
+  "video_id": "QjWK9LWav5s",
+  "dauer_s": 2339,
+  "datei": "vortraege/015-15.md",
+  "rohdaten": "rohdaten/015-15.json",
+  "sammeldatei": "lesen/011-018.md"
+ },
+ {
+  "playlist_nr": 16,
+  "titel": "خلاصة بديعة وفوائد｜حلقة16｜خلاصة علم الوضع｜ الشيخ محمد صابر",
+  "video_id": "J4bToMtyv7k",
+  "dauer_s": 1639,
+  "datei": "vortraege/016-16.md",
+  "rohdaten": "rohdaten/016-16.json",
+  "sammeldatei": "lesen/011-018.md"
+ },
+ {
+  "playlist_nr": 17,
+  "titel": "فوائد متممة 1｜حلقة17｜خلاصة علم الوضع｜ الشيخ محمد صابر",
+  "video_id": "xgGI4Z8yLKM",
+  "dauer_s": 1421,
+  "datei": "vortraege/017-1-17.md",
+  "rohdaten": "rohdaten/017-1-17.json",
+  "sammeldatei": "lesen/011-018.md"
+ },
+ {
+  "playlist_nr": 18,
+  "titel": "فوائد متممة 2｜حلقة18｜خلاصة علم الوضع｜ الشيخ محمد صابر",
+  "video_id": "g4Nx203xHQ4",
+  "dauer_s": 1107,
+  "datei": "vortraege/018-2-18.md",
+  "rohdaten": "rohdaten/018-2-18.json",
+  "sammeldatei": "lesen/011-018.md"
+ }
+]
